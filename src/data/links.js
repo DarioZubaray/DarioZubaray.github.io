@@ -25,6 +25,11 @@ export const publicProfile = [
         nombre: 'Personal Blog'
     },
     {
+        url: 'https://dariozubaray.github.io/Proyecto-Final',
+        emoji: '📚',
+        nombre: 'Docusaurus Documentation - Proyecto Final'
+    },
+    {
         url: 'https://github.com/DarioZubaray',
         emoji: '💻',
         nombre: 'Github'
