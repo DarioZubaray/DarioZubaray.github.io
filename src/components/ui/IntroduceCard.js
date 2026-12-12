@@ -56,7 +56,13 @@ export const IntroduceCard = () => {
 
                             <h3 className="pb-4">
                                 <ReactRotatingText 
-                                    items={[t('home.roles.softwareEngineer'), t('home.roles.developer'), t('home.roles.programmer'), t('home.roles.coder')]}
+                                    items={[
+                                        t('home.roles.programmerAnalyst'),
+                                        t('home.roles.softwareEngineer'),
+                                        t('home.roles.developer'),
+                                        t('home.roles.programmer'),
+                                        t('home.roles.coder')
+                                    ]}
                                 />
                             </h3>
 

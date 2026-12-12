@@ -14,10 +14,11 @@
   "home": {
     "greeting": "Hola, soy Dario Zubaray",
     "roles": {
-      "softwareEngineer": "Ingeniero de Software",
+      "programmerAnalyst": "Analista Programador",
+      "softwareEngineer": "Desarrollador de Software",
       "developer": "Desarrollador",
       "programmer": "Programador",
-      "coder": "Programador"
+      "coder": "Codeador"
     },
     "linkedin": "Agregame en LinkedIn",
     "skills": "Habilidades",
