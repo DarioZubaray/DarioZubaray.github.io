@@ -14,7 +14,7 @@
   "home": {
     "greeting": "Hi, I'm Dario Zubaray",
     "roles": {
-      "programmerAnalyst": "Programmer Analyst",
+      "programmerAnalyst": "Associate Degree in Computer Programming",
       "softwareEngineer": "Software Engineer",
       "developer": "Developer",
       "programmer": "Programmer",
@@ -138,74 +138,66 @@
     },
     "botmaker": {
         "summary": [
-        "Developed high-throughput backend services for a conversational AI platform processing millions of daily requests. Built Python and FastAPI APIs with asynchronous processing, Pydantic validation, automated testing, and AWS integrations."
+        "Omnichannel SaaS platform for customer-service automation: chatbot flows, channel integrations, contact-center management, campaigns and AI agents with guardrails. The platform handles millions of requests per day."
         ],
         "resp": [
-        "Developed REST APIs and backend services using Python and FastAPI.",
-        "Implemented asynchronous processing using asyncio.",
-        "Implemented data validation with Pydantic.",
-        "Developed and maintained automated tests with Pytest.",
-        "Integrated backend services with AWS.",
-        "Collaborated with multidisciplinary Agile teams."
+        "Design, build and maintain Python/FastAPI microservices on GCP that power core platform features, from new capabilities to production bug fixes.",
+        "Develop REST endpoints and event-driven flows using Pub/Sub, plus scheduled batch processes, backed by Spanner and BigQuery.",
+        "Integrate third-party providers: consume external APIs, expose new endpoints and webhooks for partners, working with both internal teams and external vendors.",
+        "Contribute to the AI agents feature: integrated a document-ingestion and RAG pipeline into the platform.",
+        "Build serverless functions (Node.js/Python) and work with the React + Tailwind front end."
         ],
-        "techStack": "Python, FastAPI, Pydantic, asyncio, Pytest, AWS, Docker, AI/LLMs"
+        "techStack": "Python, FastAPI, Pytest, TypeScript/Node.js, Reactjs, GCP (Pub/Sub, Spanner, BigQuery, Cloud Functions), Docker."
     },
     "accenture": {
         "summary": [
-        "Developed cloud-native and serverless backend services for a mobile dashboard application for a leading automotive manufacturer. Implemented AWS Lambda functions and REST APIs integrating API Gateway, DynamoDB, S3, and Step Functions."
+        "Consulting project for a major automotive client: backend-for-frontend of a mobile app that works as a dashboard for the vehicle's on-board computer."
         ],
         "resp": [
-        "Developed REST APIs and backend services using Python.",
-        "Implemented serverless functions with AWS Lambda.",
-        "Integrated services with API Gateway, DynamoDB, and S3.",
-        "Developed workflows using AWS Step Functions.",
-        "Developed automated tests with Pytest.",
-        "Integrated with AWS services using boto3."
+        "Built and maintained backend services in Node.js/TypeScript (NestJS), later evolved into a serverless architecture on AWS following the client's technical direction.",
+        "Exposed APIs through API Gateway with token-based authentication and user resolution on every request.",
+        "Implemented CRUD flows backed by DynamoDB and Lambda functions deployed with Serverless Framework.",
+        "Built custom integrations where managed AWS components had limitations (e.g. a custom HTTP client in Lambda for an endpoint requiring GET with a body)."
         ],
-        "techStack": "Python, AWS Lambda, API Gateway, DynamoDB, S3, Step Functions, boto3, Pytest"
+        "techStack": "Javascript, Node.js, TypeScript, NestJS, AWS (API Gateway, Lambda, DynamoDB, Cognito/IAM), Serverless Framework."
     },
     "number8": {
         "summary": [
-        "Developed backend microservices and REST APIs using Python and FastAPI, applying modular architecture, dependency injection, SQLAlchemy, Pydantic, and asynchronous processing."
+        "Consulting project for a Los Angeles-based startup building an on-demand mobile mechanic service: car owners schedule periodic maintenance at their own location (e.g. their workplace parking lot), with expansion plans across the US. Distributed Latin American team working daily in English with US-based PO and PM."
         ],
         "resp": [
-        "Developed microservices and REST APIs using Python and FastAPI.",
-        "Applied modular architecture and dependency injection.",
-        "Implemented data access using SQLAlchemy and PostgreSQL.",
-        "Implemented data validation and serialization with Pydantic.",
-        "Implemented asynchronous processing using asyncio.",
-        "Developed automated tests with Pytest.",
-        "Containerized services using Docker."
+        "Developed and maintained backend services in Python (FastAPI, Pydantic, SQLAlchemy) on AWS (boto3), including new features and production fixes.",
+        "Built features for the mechanics' web app, a React PWA (Redux, React Router, Formik) used on mobile devices in the field, including a Mapbox-based map view.",
+        "Integrated a third-party calendar provider to manage service scheduling.",
+        "Contributed to the customer web portal, server-side rendered with Jinja templates.",
+        "Collaborated in an Agile team, working across back end and front end, resolving tickets and delivering new features."
         ],
-        "techStack": "Python, FastAPI, SQLAlchemy, Pydantic, PostgreSQL, asyncio, Pytest, Docker"
+        "techStack": "Python, FastAPI, Pydantic, SQLAlchemy, React, Redux, Formik, React Router, Jest, Mapbox, AWS (boto3), Jinja, PWA, Docker."
     },
     "globant": {
         "summary": [
-        "Developed scalable microservices and serverless solutions for an enterprise FinTech platform. Designed REST APIs, asynchronous services, and AWS integrations using Python."
+        "Consulting project for a Caribbean bank launching a digital wallet and prepaid card mobile app. Large-scale Agile program: around 60 people organized in cross-functional cells (front end, back end, QA, Scrum Master, PO)."
         ],
         "resp": [
-        "Developed microservices and REST APIs using Python and FastAPI.",
-        "Implemented services with asynchronous processing.",
-        "Developed serverless functions using AWS Lambda.",
-        "Integrated with AWS services using boto3.",
-        "Integrated APIs with API Gateway and DynamoDB.",
-        "Containerized and deployed services using Docker and Kubernetes."
+        "Developed backend services in Node.js (Express) running on AWS Lambda, with PostgreSQL on RDS, serving the React Native mobile app.",
+        "Integrated the platform with a third-party card-management core, exposing the endpoints consumed by the app.",
+        "Wrote unit tests for my own code and used Amazon CodeGuru for code review.",
+        "Worked within a Scrum-at-scale structure, coordinating with front-end and QA peers in my cell and with the wider back-end community."
         ],
-        "techStack": "Python, FastAPI, boto3, AWS Lambda, API Gateway, DynamoDB, Docker, Kubernetes"
+        "techStack": "Node.js, Express, AWS (Lambda, RDS), PostgreSQL, Docker, React Native (integration), Jest."
     },
     "imagosur": {
         "summary": [
         "Refactored critical data synchronization processes, reducing daily processing time from 45 to 5 minutes through more efficient memory management."
         ],
         "resp": [
-        "Refactored and optimized data synchronization processes.",
-        "Optimized memory usage to improve performance.",
-        "Developed and maintained backend applications.",
-        "Developed solutions using Java, Spring, and Python.",
-        "Developed frontend applications using JavaScript and React.",
-        "Worked with SQL Server and MySQL databases."
+        "Developed web, desktop and mobile applications.",
+        "Implemented backend services using differents technologies.",
+        "Designed and maintained integrations with relational databases.",
+        "Participated in deployment, monitoring and production support activities.",
+        "Worked directly with end users to resolve incidents and improve business processes."
         ],
-        "techStack": "Java, Spring, Python, JavaScript, React, .NET, SQL Server, MySQL"
+        "techStack": "JavaScript, Typescript, Nodejs, SQL Server, MySQL."
     }
   },
   "biography": {
