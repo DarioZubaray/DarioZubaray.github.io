@@ -19,11 +19,7 @@ export const publicProfile = [
         emoji: '🧑‍🎓',
         nombre: 'Fernando Herrera - My Student Profile'
     },
-    {
-        url: 'https://dar10comyr.blogspot.com/',
-        emoji: '📓',
-        nombre: 'Personal Blog'
-    },
+    //{url: 'https://dar10comyr.blogspot.com/',emoji: '📓',nombre: 'Personal Blog'},
     {
         url: 'https://dariozubaray.github.io/Proyecto-Final',
         emoji: '📚',
@@ -35,13 +31,8 @@ export const publicProfile = [
         nombre: 'Github'
     },
     {
-        url: 'https://drive.google.com/file/d/1XCrUatIwcROt_Qz9fFzvpTUi5N8BFODd/view?usp=sharing',
+        url: 'https://drive.google.com/file/d/1sIWyo_pizn3d0EMu06u40w8yK2eVTzfy/view?usp=sharing',
         emoji: '📄',
         nombre: 'CV one page'
-    },
-    {
-        url: 'https://drive.google.com/file/d/1ebJU3xhFCeQDARJeMDd0x--vyFlzzTK2/view?usp=sharing',
-        emoji: '📜',
-        nombre: 'Full CV'
     }
 ]

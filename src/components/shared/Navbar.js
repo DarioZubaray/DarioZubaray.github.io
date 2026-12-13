@@ -57,16 +57,7 @@ export const Navbar = () => {
                 {t('nav.studies')}
               </NavLink>
             </li>
-            <li className="nav-item active" onClick={handleNavCollapse}>
-              <NavLink
-                activeClassName="active"
-                className="nav-item nav-link"
-                exact
-                to="/blog"
-              >
-                {t('nav.blog')}
-              </NavLink>
-            </li>
+            {/*<li className="nav-item active" onClick={handleNavCollapse}><NavLink activeClassName="active" className="nav-item nav-link" exact to="/blog" >{t('nav.blog')}</NavLink></li>*/}
             <li className="nav-item active" onClick={handleNavCollapse}>
               <NavLink
                 activeClassName="active"
