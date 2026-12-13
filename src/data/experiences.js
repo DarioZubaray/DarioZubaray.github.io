@@ -27,8 +27,7 @@ export const experiences = [
       "experience.accenture.resp.0",
       "experience.accenture.resp.1",
       "experience.accenture.resp.2",
-      "experience.accenture.resp.3",
-      "experience.accenture.resp.4"
+      "experience.accenture.resp.3"
     ],
     techStackKey: "experience.accenture.techStack",
     from: { month: 4, monthNameKey: 'experience.months.april', year: 2023 },
@@ -66,8 +65,7 @@ export const experiences = [
       "experience.globant.resp.0",
       "experience.globant.resp.1",
       "experience.globant.resp.2",
-      "experience.globant.resp.3",
-      "experience.globant.resp.4"
+      "experience.globant.resp.3"
     ],
     techStackKey: "experience.globant.techStack",
     from: { month: 9, monthNameKey: 'experience.months.september', year: 2021 },

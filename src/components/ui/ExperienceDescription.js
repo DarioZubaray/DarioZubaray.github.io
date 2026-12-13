@@ -82,3 +82,41 @@ export const ExperienceDescriptionBody = ({ exp }) => {
     </div>
   )
 }
+
+export const ExperienceDescriptionResposabilities = ({ exp }) => {
+  const { t } = useTranslation();
+
+  return (
+    <div>
+        <h6 style={{ fontWeight: 'bold', fontStyle: 'italic', textDecoration: 'underline', marginTop: '10px' }}>
+            {t('home.description')}
+        </h6>
+        <br/>
+        <div>
+        {/* Resumen */}
+        <p style={{ textIndent: 10 }}>
+            {exp.summaryKeys.map((key, idx) => (
+                <span key={'summary-' + idx}>{t(key)}</span>
+            ))}
+        </p>
+        
+        {/* Sección Responsabilidades */}
+        <h6 style={{ fontWeight: 'bold', fontStyle: 'italic', textDecoration: 'underline', marginTop: '10px' }}>
+            {t('home.responsibilities')}
+        </h6>
+        <ul style={{ paddingLeft: '20px' }}>
+            {exp.responsibilityKeys.map((key, index) => (
+                <li key={'resp-' + index}>{t(key)}</li>
+            ))}
+        </ul>
+
+        {/* Sección Tech Stack */}
+        <p style={{ marginTop: '10px' }}>
+            <strong style={{ fontStyle: 'italic', textDecoration: 'underline' }}>{t('home.techStack')}</strong>
+            {' '}
+            {t(exp.techStackKey)}
+        </p>
+        </div>
+    </div>
+  )
+}
