@@ -61,6 +61,15 @@
     "calculator": "Calculadora",
     "tictactoe": "Tres en Raya"
   },
+  "about": {
+    "title": "Sobre mí",
+    "back": "⬅ Volver al inicio",
+    "section1": "Soy Full Stack Engineer con más de diez años de experiencia, radicado en Argentina. Mi núcleo es Python y FastAPI en el backend, con TypeScript, Node.js y React encima.",
+    "section2": "Ahora trabajo en Botmaker, en una plataforma omnicanal de automatización de atención al cliente que maneja millones de peticiones por día. Construyo y mantengo microservicios en Python sobre GCP, con Pub/Sub, Spanner y BigQuery, y también trabajo en el front end con React, aproximadamente un treinta por ciento de mi tiempo. Últimamente he estado integrando funcionalidades de IA en la plataforma, incluyendo un pipeline de ingesta de documentos y RAG para los agentes de IA.",
+    "section3": "Antes de eso, trabajé en proyectos de consultoría en distintas industrias: un marketplace de mecánicos bajo demanda para una startup de Estados Unidos, donde construí servicios con FastAPI y una PWA en React; una billetera digital para un banco en la República Dominicana; y un backend móvil serverless en AWS para una compañía automotriz. Eso me dio experiencia con equipos Agile grandes, con distintas arquitecturas, y trabajando a diario en inglés con stakeholders de EE. UU.",
+    "section4": "Empecé mi carrera manteniendo sistemas empresariales legacy, lo que me enseñó a entender un problema antes de elegir una solución. Por ejemplo, reemplacé un flujo de sincronización legacy y reduje su tiempo de procesamiento de 45 minutos a 5.",
+    "section5": "Ahora busco un rol donde pueda seguir construyendo productos full stack y profundizar en ingeniería de IA. Es lo que me llamó la atención sobre esta posición."
+  },
   "conversor": {
     "title": "Conversor Numérico",
     "decimal": "Decimal",

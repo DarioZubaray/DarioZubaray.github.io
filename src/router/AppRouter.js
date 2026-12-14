@@ -13,6 +13,7 @@ import { DemoScreen } from '../components/portfolio/DemoScreen';
 import { ConversorScreen } from '../components/portfolio/ConversorScreen';
 import TypeMatchupScreen from '../components/portfolio/TypeMatchupScreen';
 import FlappyWiuScreen from '../components/portfolio/FlappyWiuScreen';
+import { AboutScreen } from '../components/portfolio/AboutScreen';
 
 export const AppRouter = () => {
 
@@ -56,6 +57,9 @@ export const AppRouter = () => {
               </Route>
               <Route path="/flappy-wiu">
                 <FlappyWiuScreen />
+              </Route>
+              <Route path="/about">
+                <AboutScreen />
               </Route>
               <Route path="/">
                 <HomeScreen />

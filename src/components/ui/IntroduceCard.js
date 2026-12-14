@@ -1,5 +1,6 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useHistory } from 'react-router-dom';
 import moment from 'moment';
 import ReactRotatingText from 'react-rotating-text';
 import '../ui/introduceCard.css';
@@ -35,7 +36,26 @@ function getRandomProfile(profiles) {
 
 export const IntroduceCard = () => {
     const { t } = useTranslation();
+    const history = useHistory();
     const profileImage = getRandomProfile(profiles);
+    const clickCount = useRef(0);
+    const clickTimer = useRef(null);
+
+    const handleProfileClick = () => {
+        clickCount.current += 1;
+
+        if (clickCount.current >= 3) {
+            clickCount.current = 0;
+            clearTimeout(clickTimer.current);
+            history.push('/about');
+            return;
+        }
+
+        clearTimeout(clickTimer.current);
+        clickTimer.current = setTimeout(() => {
+            clickCount.current = 0;
+        }, 600);
+    };
 
     return (
         <header className="row">
@@ -49,6 +69,7 @@ export const IntroduceCard = () => {
                                 className="img-fluid"
                                 width={500}
                                 height={500}
+                                onClick={handleProfileClick}
                             />
                         </div>
                         <div className="col-md-8">

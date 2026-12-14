@@ -61,6 +61,15 @@
     "calculator": "Calculator",
     "tictactoe": "TicTacToe"
   },
+  "about": {
+    "title": "About me",
+    "back": "⬅ Back to home",
+    "section1": "I'm a Full Stack Engineer with over ten years of experience, based in Argentina. My core is Python and FastAPI on the backend, with TypeScript, Node.js and React on top.",
+    "section2": "Right now I work at Botmaker, on an omnichannel platform for customer-service automation that handles millions of requests per day. I build and maintain Python microservices on GCP, with Pub/Sub, Spanner and BigQuery, and I also work on the React front end, about thirty percent of my time. Recently I've been integrating AI features into the platform, including a document-ingestion and RAG pipeline for the AI agents.",
+    "section3": "Before that, I worked on consulting projects across different industries: a mechanic-on-demand marketplace for a US startup, where I built FastAPI services and a React PWA; a digital wallet for a bank in the Dominican Republic; and a mobile backend on serverless AWS for an automotive company. That gave me experience with large Agile teams, with different architectures, and with working daily in English with US stakeholders.",
+    "section4": "I started my career maintaining legacy enterprise systems, which taught me to understand a problem before choosing a solution. For example, I replaced a legacy sync flow and cut its processing time from 45 minutes to 5.",
+    "section5": "Now I'm looking for a role where I can keep building full stack products and go deeper into AI engineering. That's what caught my attention about this position."
+  },
   "conversor": {
     "title": "Numeric Conversor",
     "decimal": "Decimal",
